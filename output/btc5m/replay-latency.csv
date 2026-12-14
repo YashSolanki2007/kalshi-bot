@@ -1,0 +1,7 @@
+sample,count,p50_ms,p90_ms
+trade event to PMData capture,1097926,9.604,32.404
+gap between executed Up trades,1096816,93.0,649.0
+gap between distinct Up trade timestamps,1092961,93.0,651.0
+Chainlink observation to PMData capture,304085,1354.382,1816.5152000000003
+Chainlink observation to first possible simulated order arrival,304085,2250.0,2250.0
+baseline simulated order arrival to fill print,29480,948.0,3280.0

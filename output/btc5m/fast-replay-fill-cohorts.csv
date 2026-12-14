@@ -1,0 +1,13 @@
+classification,fill_rule,cohort,fill_events,filled_shares,settlement_pnl,pnl_c_per_share,markout_5s_c_per_share
+position at placement,trade_through,inside at placement,865,2969.9018359999986,-80.78602917000003,-2.7201582284890065,-1.8663580069807544
+position at placement,trade_through,at best at placement,17028,50924.93185700003,-795.3317076599998,-1.5617727479603396,-2.348874691466556
+position at placement,trade_through,behind best at placement,9453,33961.66815400007,-1179.25099662,-3.4722999802973624,-2.7109207713282704
+position at placement,trade_through,no two-sided book at placement,84,363.86,-3.010799999999997,-0.827461111416478,-2.4142264973162564
+position at placement,touch,inside at placement,1056,3811.465703999999,-61.57243889,-1.615453048032989,-1.5750701856152578
+position at placement,touch,at best at placement,44295,153291.03387300004,577.27523025,0.3765877335841223,0.013291721912059287
+position at placement,touch,behind best at placement,19873,73760.44371000007,-1178.8959309399997,-1.598276625849759,-1.0615925247806086
+position at placement,touch,no two-sided book at placement,728,2994.17,-16.69819999999997,-0.5576904450983068,-3.2425188176978152
+print relative to limit,trade_through,trade beyond quote,27430,88220.36184700005,-2058.3795334499996,-2.3332249951772277,-2.473251872351928
+print relative to limit,trade_through,trade at quote,0,0.0,0.0,,
+print relative to limit,touch,trade beyond quote,18280,51062.51727000002,-1370.9080346700002,-2.684763908957205,-2.699217322098131
+print relative to limit,touch,trade at quote,47672,182794.59601699995,691.0166950899995,0.37802906111389356,0.30804189810629834
