@@ -1,0 +1,17 @@
+series,criterion,addresses,also_btc5m,also_both_btc
+btc5m,any_fill,5677,5677,962
+btc5m,repeat,1446,1446,161
+btc15m,any_fill,2032,962,962
+btc15m,repeat,370,161,161
+eth5m,any_fill,1017,806,413
+eth5m,repeat,259,156,63
+eth15m,any_fill,629,338,289
+eth15m,repeat,168,57,50
+sol5m,any_fill,742,461,251
+sol5m,repeat,169,82,45
+sol15m,any_fill,418,250,225
+sol15m,repeat,120,30,26
+xrp5m,any_fill,479,371,222
+xrp5m,repeat,129,53,29
+xrp15m,any_fill,355,191,171
+xrp15m,repeat,105,25,20
