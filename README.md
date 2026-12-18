@@ -19,3 +19,12 @@ Run the report's commands from this folder. The scripts use a pinned revision of
 - [Wallet persistence](output/btc5m/wallets/persistence/README.md) tracks repeat addresses across five-minute markets and includes a [session activity chart](output/btc5m/wallets/persistence/activity.png).
 
 Run the linked reports' reproduction commands from this folder, which serves as the research project root. The reports describe the source data, sampling choices and limitations. The rankings describe observed addresses and historical results. They cannot establish wallet ownership or future profitability.
+
+## Quoting, inventory and cancellations
+
+- [Maker spread profiles](output/btc5m/maker_quotes/README.md) compare selected wallets, depth pricing and queue assumptions.
+- [Inventory decisions](output/btc5m/position_risk/README.md) test adjusting inventory less frequently and pausing the side that adds exposure.
+- [Volatility, price prediction and cancellations](output/btc5m/cancellation/README.md) compare one-second forecasts with estimates of execution quality. Every regression policy lost money in the test replay.
+- [Fill frequency and execution timing](output/btc5m/cancellation/README.md#5-fill-frequency-across-ten-days) explain why the inside-spread rule averaged 7.74 fills per round with a median of four. Over 2,825 rounds the simulated result fell from +$705.19 to −$65.07 when fills needed 100 ms of resting time after arrival. This rule was selected after reviewing the data.
+
+The three studies share the saved settlement outcomes. Reproduce them in the order listed above, running commands from this folder.
