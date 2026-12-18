@@ -28,3 +28,10 @@ Run the linked reports' reproduction commands from this folder, which serves as 
 - [Fill frequency and execution timing](output/btc5m/cancellation/README.md#5-fill-frequency-across-ten-days) explain why the inside-spread rule averaged 7.74 fills per round with a median of four. Over 2,825 rounds the simulated result fell from +$705.19 to −$65.07 when fills needed 100 ms of resting time after arrival. This rule was selected after reviewing the data.
 
 The three studies share the saved settlement outcomes. Reproduce them in the order listed above, running commands from this folder.
+
+## BTC volatility and quote selection
+
+- [Volatility and price improvement](output/btc5m/inside_vol/README.md) compares fill rates and simulated returns across 2,825 five-minute markets. It separates volatility measured after each round from filters using information available when quoting.
+- [Volatility persistence and damping](output/btc5m/vol_carry/README.md) tracks 35,134 adjacent BTC windows over 123 days and tests a high-volatility filter on 2,535 eligible Polymarket markets. The [first-minute inventory analysis](output/btc5m/vol_carry/exit_summary.csv) distinguishes the value at the end of quoting from the eventual settlement payout.
+
+Both reports include reproduction commands. They use the earlier cancellation study's replay settings and archived results. The profitability estimates are sensitive to fill timing and inventory held through settlement.
